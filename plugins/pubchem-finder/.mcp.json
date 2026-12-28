@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "pubchem-finder": {
+      "command": "uvx",
+      "args": [
+        "--python=3.14",
+        "pubchem-finder==2.2.3",
+        "mcp"
+      ]
+    }
+  }
+}
